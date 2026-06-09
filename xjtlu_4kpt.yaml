@@ -1,0 +1,29 @@
+# XJTLU 4 角点数据集配置 (v2.0)
+# 指向转换后的新目录
+
+path: E:\神经网络2.0\dataset\XJTLU_YOLO26_4KPT
+train: train.txt
+val: val.txt
+test:
+
+# 14 个机器人编号
+# 步兵 1v1 自瞄只需要红方 R1-R5 + RO + RS
+nc: 14
+names:
+  0: B1
+  1: B2
+  2: B3
+  3: B4
+  4: B5
+  5: BO
+  6: BS
+  7: R1
+  8: R2
+  9: R3
+  10: R4
+  11: R5
+  12: RO
+  13: RS
+
+# 4 角点 + visibility (必须与 yolo26n-pose-4kpt.yaml 一致)
+kpt_shape: [4, 3]
